@@ -15,7 +15,7 @@ take orders or process payments.
   Search by product, color or size, filter by stock and sort by price.
 - Choose sizes and colors, save favorites and manage bag quantities.
   The browser stores both lists locally when storage is available.
-- Optional [TensorPass AI Connect](https://github.com/tensorpass/aiconnect) shopping help uses a system
+- Optional [TensorPass AI Connect](https://github.com/tensorpass/aiconnect) shopping help uses a system 
   prompt to ground suggestions in the catalog through the MCP server.
   Answers run on the visitor's own AI account through AI Wallet, or on
   free answers enabled by the site key.
