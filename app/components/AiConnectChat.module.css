@@ -1,0 +1,15 @@
+.chat {
+  --aic-accent: #18362b;
+  --aic-focus: #265e49;
+  --aic-ink: #17271f;
+  --aic-ground: #f5f6f3;
+  --aic-border: #dee3dd;
+  --aic-radius: 16px;
+}
+
+.chat :global(.aic-fab) {
+  width: 48px;
+  height: 48px;
+  right: 16px;
+  bottom: max(16px, env(safe-area-inset-bottom));
+}
